@@ -1,8 +1,8 @@
 # 링크 검사 결과
 
-검사한 링크 186개 · 열리지 않은 링크 12개 · 다른 주소로 넘어간 링크 5개
+검사한 링크 196개 · 열리지 않은 링크 12개 · 다른 주소로 넘어간 링크 5개
 
-해외 자동 접속을 막는 사이트(mot-art-museum.jp, suntory.co.jp, momat.go.jp)의 링크 7개는 여기서 확인할 수 없어 뺐어요. 일반 브라우저로는 열려요. 응답이 느려 시간 초과가 난 링크도 실제로는 열릴 수 있어요.
+해외 자동 접속을 막는 사이트(mot-art-museum.jp, suntory.co.jp, momat.go.jp)의 링크 11개는 여기서 확인할 수 없어 뺐어요. 일반 브라우저로는 열려요. 응답이 느려 시간 초과가 난 링크도 실제로는 열릴 수 있어요.
 
 ## 열리지 않은 링크
 
@@ -14,10 +14,10 @@
 | ERR URLError: <urlopen error timed out> | https://www.kosetsu-museum.or.jp/nakanoshima/ | kosetsu-figures.venueUrl |
 | ERR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl | https://ch.kanagawa-museum.jp/exhibition/11382 | kanagawa-rekihaku-intro.url |
 | ERR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl | https://ch.kanagawa-museum.jp/ | kanagawa-rekihaku-intro.venueUrl |
-| 503 | https://www.touken.or.jp/museum/ | touken-kotetsu.venueUrl |
 | ERR URLError: <urlopen error timed out> | https://www.seikado.or.jp/xo_event/the-masks-%E4%BB%AE%E9%9D%A2%E3%81%AB%E9%AD%85%E3%81%9B%E3%82%89%E3%82%8C%E3%81%9F%E4%BA%BA%E3%80%85/ | seikado-masks.url |
-| ERR URLError: <urlopen error timed out> | https://www.seikado.or.jp/ | seikado-masks.venueUrl, seikado-ohina.venueUrl |
+| ERR URLError: <urlopen error timed out> | https://www.seikado.or.jp/ | seikado-masks.venueUrl, seikado-ohina.venueUrl, seikado-yakimono.venueUrl |
 | ERR URLError: <urlopen error timed out> | https://shoto-museum.jp/ | shoto-funakoshi-naoki.venueUrl |
+| 404 | https://creative-museum.tokyo/ | cmt-yugioh.venueUrl |
 | 403 | https://www.ktv.jp/event/vangogh/ | kobecity-vangogh-arles.url |
 | 403 | https://www.ktv.jp/event/turner_osaka | nakanoshima-turner.url |
 
